@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(vibefix --help:*)",
+      "Bash(python:*)",
+      "Bash(timeout:*)",
+      "Bash(vibefix)",
+      "Bash(pip show:*)",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix:*)",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix --cmd \"搜索log结尾文件中包含abc的行\")",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix --cmd \"查找当前目录下所有超过10MB的文件\")",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix --cmd \"删除当前目录下所有.log文件\")",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix --cmd \"强制递归删除tmp目录\")",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix --cmd \"列出占用内存最多的10个进程\")",
+      "Bash(DEEPSEEK_API_KEY=\"sk-3eaa27092cd64e2fa0f3c5e21e2e7dfc\" vibefix --cmd \"将当前目录下所有txt文件中的foo替换为bar\")"
+    ]
+  }
+}

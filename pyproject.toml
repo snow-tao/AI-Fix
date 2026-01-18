@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vibefix"
+version = "0.1.0"
+description = "AI-powered CLI error fixer - smarter than thefuck"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "VibeFix Team" }
+]
+dependencies = [
+    "openai>=1.0.0",
+    "rich>=13.0.0",
+    "pyperclip>=1.8.0",
+]
+
+[project.scripts]
+vibefix = "vibefix.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vibefix"]
